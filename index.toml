@@ -305,6 +305,10 @@ hash = "de69dbce4e618d48710765b0a17103259ae275cf8d06fda25fb0855f86df60fb"
 metafile = true
 
 [[files]]
+file = "mods/museum-1.0.3-26.3.jar"
+hash = "de98aaae96765ea4a5a7854dc98d5d5469bd7d78d9e4bb68b2bfbfbcb807f106"
+
+[[files]]
 file = "mods/no-chat-reports.pw.toml"
 hash = "5703b6163c4d57419252536c5b9d59d28baf71d33474dff381f05e8229952fe4"
 metafile = true
