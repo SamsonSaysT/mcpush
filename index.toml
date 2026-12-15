@@ -57,8 +57,7 @@ hash = "b9e93c00bea287874ef4a60cfa78e7a0f333f15682c8f3fe33c6a7147ddd6d18"
 
 [[files]]
 file = "config/splashchanger.json"
-hash = "40ad1d3485d0e6ed7fb2b7e27b36b92d6089b1266e9eaf43b0366daa70201806"
-preserve = true
+hash = "8b2e7b8bcb28674c8ed1d68c7d6cedeadff123dcc2b75e9559007d0beaf39fce"
 
 [[files]]
 file = "mods/animal-garden-bull-shark.pw.toml"
