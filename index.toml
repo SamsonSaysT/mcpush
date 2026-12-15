@@ -169,6 +169,11 @@ hash = "6a0b784894a89998db3e680b7cdeaf7926b3cd40f452d4cc980985e829ae4cc6"
 metafile = true
 
 [[files]]
+file = "mods/entityculling.pw.toml"
+hash = "776163886f16a283c807b51dc8be1a544c90a4c7eec92a4cc435db71f339a5eb"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
 metafile = true
@@ -206,6 +211,11 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "6577d3d37ef8fe58587cb9e79216e2c2b6ffb0b8d78e09ee36d1271e7c97984c"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "a91cb7d2f6cacbb146b84df3154d9fea18b9e4663dd48ede41e6ac4dcb2c6270"
 metafile = true
 
 [[files]]
