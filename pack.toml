@@ -1,12 +1,12 @@
 name = "okayy"
 author = "tony"
-version = "4.0.1"
+version = "4.0.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "8ebb2d8ff701290ece9c35a11dc658e607ae5fb2b7b822a6210f3e7ae1778957"
+hash = "8e75f2521331315c20f2ed7a1bb77791d39001d1610f40f5b7d8b797719d0fdf"
 
 [versions]
 fabric = "0.20.1"

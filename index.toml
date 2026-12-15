@@ -313,6 +313,10 @@ hash = "3bdcb71603c785e61cb069b0a9dc3ede08f593c765bd5613a10571385e781d48"
 metafile = true
 
 [[files]]
+file = "mods/pocket_dimension-fabric-26.3-3.2.jar"
+hash = "a44d4138cc557f0a29f95a67f0da9f22e48cea0a4bc7aa00dcdeb96b27d7fd52"
+
+[[files]]
 file = "mods/polymer.pw.toml"
 hash = "f0207aa5d2c72055611c642b78a917e4a274ca73c20cfc4d8722cffcd5395be4"
 metafile = true
