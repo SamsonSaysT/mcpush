@@ -402,6 +402,26 @@ hash = "ae86fdc9623a69c6ce19c2a56e03e86277cb2b28ef766dfa47b992b861322d02"
 metafile = true
 
 [[files]]
+file = "resourcepacks/default-dark-mode.pw.toml"
+hash = "68e38a6d65bdae1bce7e63a97426f7a546180ec4ad2b8a511b4426a21b644544"
+metafile = true
+
+[[files]]
+file = "resourcepacks/even-better-enchants.pw.toml"
+hash = "e90f5deef6ac5446f4231b31b8e9ba0e1193b83f8bb147d9431747551fe2a70f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/low-fire.pw.toml"
+hash = "0b2882e547e13a99472bc54407529d7dd730ff70c81d7d23e6fa139ac059c09b"
+metafile = true
+
+[[files]]
+file = "resourcepacks/visual-armor-trims.pw.toml"
+hash = "f1cc20177801e228ac30a7f20d93b4308bed064498cc39c518817f8af1f37dc2"
+metafile = true
+
+[[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.8.zip"
 hash = "9c082960d858cc40b23b52563439b9790250dea9a7fb9a4ac00d2288aa1dbc2c"
 

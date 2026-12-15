@@ -1,0 +1,8 @@
+name = "Even Better Enchants (moved to server pack)"
+filename = "EvenBetterEnchants_v3_1.21.5+.zip"
+side = "client"
+
+[download]
+url = "https://samsonsayst.github.io/mcpush/retired/moved-to-server-pack.zip"
+hash-format = "sha256"
+hash = "58163312258888587c0d64c6caaedf3a1ffb05b29e3a075437d5505fb775e639"
