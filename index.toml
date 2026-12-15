@@ -17,6 +17,11 @@ file = "config/iris.properties"
 hash = "73dc51a9ea26dffd6673e7984002cbd9ae8d21eaee65921db4ee0d04f3330c7f"
 
 [[files]]
+file = "config/jade/jade.json"
+hash = "b7333f69c93c5d0190dda0376e8bae7150cacf1864a85d1894ebf761c0e29fc2"
+preserve = true
+
+[[files]]
 file = "config/paperdoll-client.toml"
 hash = "8a2d88255b8c29dfdd02ed47faa7722b4159346a400308580d163f35b3caa38e"
 
