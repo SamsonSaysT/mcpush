@@ -1,13 +1,13 @@
 name = "Macaw's Lights and Lamps"
-filename = "mcw-lights-1.1.5-mc26.1fabric.jar"
+filename = "mcw-lights-1.1.5-mc26.3fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/w4an97C2/versions/3pQc7GPB/mcw-lights-1.1.5-mc26.1fabric.jar"
+url = "https://cdn.modrinth.com/data/w4an97C2/versions/LolTDv3X/mcw-lights-1.1.5-mc26.3fabric.jar"
 hash-format = "sha512"
-hash = "620c34aa6fbe1e8a7c94e1f5f1f1c09de8f65dc751fa201d329be8f02c829fe09fc262cfef538206702dd981cea612f686451c8beae62c5589912d1749ea9ab4"
+hash = "ca8d0cc9841d5071abec7286e590aaad8af9326378702a3f44dfab27f15148509f3d7c8544a610085fc4e5f3ad8f3dcf3d8a9524751589503d8cec271598c8a4"
 
 [update]
 [update.modrinth]
 mod-id = "w4an97C2"
-version = "3pQc7GPB"
+version = "LolTDv3X"

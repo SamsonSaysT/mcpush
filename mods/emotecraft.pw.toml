@@ -1,13 +1,13 @@
 name = "Emotecraft"
-filename = "emotecraft-for-MC26.1.2-3.3.0-a.build.150.jar"
+filename = "emotecraft-for-MC26.3-3.5.0-b.build.179.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/pZ2wrerK/versions/ZkP5YEad/emotecraft-for-MC26.1.2-3.3.0-a.build.150.jar"
+url = "https://cdn.modrinth.com/data/pZ2wrerK/versions/TYkuVa5C/emotecraft-for-MC26.3-3.5.0-b.build.179.jar"
 hash-format = "sha512"
-hash = "26aaf49e399a10ae1b54bb14887a37f52a2101c8d5f97bc6d252bab854f0f2dff820bf968d3260e52c306a027876e05afed205103a39519f8dff9176b686acf1"
+hash = "9985654cd3b1e601d2b6dde3ed950cfdce35369ee44c3694d576dfb18396823e496f739eb148e5217b144cfa41fece45ee29e14a3274d992bb0780c7eac501bb"
 
 [update]
 [update.modrinth]
 mod-id = "pZ2wrerK"
-version = "ZkP5YEad"
+version = "TYkuVa5C"

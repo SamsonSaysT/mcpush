@@ -1,13 +1,13 @@
 name = "Plushables"
-filename = "plushables-fabric-2.3.2+26.1.jar"
+filename = "plushables-fabric-2.6.1+26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/bpUgmHBo/versions/veaGkP2s/plushables-fabric-2.3.2%2B26.1.jar"
+url = "https://cdn.modrinth.com/data/bpUgmHBo/versions/og0GBAcE/plushables-fabric-2.6.1%2B26.3.jar"
 hash-format = "sha512"
-hash = "dd3e0cc850abfad8127833f01dac7a5c99744a3e5115ea5d625044e657e3e8780eb8d9fcb45c5831277ab500d795335795871dfc4b6b5909b8826e5ed59deaa1"
+hash = "a7068254151b94605e1a11585e9d9bda3be852c56114d0475ed0df3947998cb929acf9706f9c8d615a2f693698b7c62396e0ebe903f004007ec3863f8da25940"
 
 [update]
 [update.modrinth]
 mod-id = "bpUgmHBo"
-version = "veaGkP2s"
+version = "og0GBAcE"

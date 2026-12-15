@@ -1,13 +1,13 @@
 name = "Animal Garden - Manatee"
-filename = "animalgarden_manatee-1.0.2-fabirc-26.1.2-0.145.4.jar"
+filename = "animalgarden-manatee-1.0.2-fabric-26.3-0.161.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/XzTcXQrj/versions/ZmyMgRN8/animalgarden_manatee-1.0.2-fabirc-26.1.2-0.145.4.jar"
+url = "https://cdn.modrinth.com/data/XzTcXQrj/versions/N0r9Xbgz/animalgarden-manatee-1.0.2-fabric-26.3-0.161.0.jar"
 hash-format = "sha512"
-hash = "a94ebff7340194afff3f503d6024a262819169f819a51c783ce115aa3ea118a402d1d345a34b1c633b3b829d5aa95f5bf84b0f523345522e8e561c90aebe3fdc"
+hash = "a48f0bd416ee2c2b6219178215effab10ee8ea8435ecea1b67047e7427778cae4d56d7af4b9baf073e52c2e738d4796a0adaba98b003e77fffaf8f2d0754c88d"
 
 [update]
 [update.modrinth]
 mod-id = "XzTcXQrj"
-version = "ZmyMgRN8"
+version = "N0r9Xbgz"

@@ -1,0 +1,13 @@
+name = "Propwash FPV"
+filename = "propwash-fabric-26.3-0.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BeyALe8X/versions/oFNClxCr/propwash-fabric-26.3-0.6.0.jar"
+hash-format = "sha512"
+hash = "5007f5461ddfdee64124063f970c63787f9e9852b0f1b54848f810a441a39d3102655059beb28f40515a6e9eb83bdeb8accfc1f308a38b53ddb3a003570226f6"
+
+[update]
+[update.modrinth]
+mod-id = "BeyALe8X"
+version = "oFNClxCr"

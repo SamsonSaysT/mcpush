@@ -1,13 +1,13 @@
 name = "okayy"
 author = "tony"
-version = "3.5.1"
+version = "4.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9fc0bb531b0841ec8b650a263f4b8d0d64bea57bf2856b314b5cb02449e083d4"
+hash = "de6fa9a2c0786bac1ab6f63978fd68e236c5c5c8bddec7b7ec457799eba2d7be"
 
 [versions]
-fabric = "0.19.2"
-minecraft = "26.1.2"
+fabric = "0.20.1"
+minecraft = "26.3"

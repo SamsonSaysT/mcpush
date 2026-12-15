@@ -1,13 +1,13 @@
 name = "Camerapture"
-filename = "camerapture-1.10.14+mc26.1.2.jar"
+filename = "camerapture-1.10.15+mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/9dzLWnmZ/versions/ctCRkXmr/camerapture-1.10.14%2Bmc26.1.2.jar"
+url = "https://cdn.modrinth.com/data/9dzLWnmZ/versions/zo2icmIo/camerapture-1.10.15%2Bmc26.3.jar"
 hash-format = "sha512"
-hash = "2af2fedac1b911620a173c6831d2bc19ed860c3b9fe6f7f02f6e9fba9924897a062f107154e59679fc85d781361a0438fdb1eed5529a06ba23fa4bc9de0fe43f"
+hash = "321f75547b7c9684b76a677d091f96f4387d35be7c41555916f6e59bebd05d3826f2a5bae328090c83c78130c45c3ad5eb39c90e5cb4a3f61a2e9bc13ce3af8f"
 
 [update]
 [update.modrinth]
 mod-id = "9dzLWnmZ"
-version = "ctCRkXmr"
+version = "zo2icmIo"

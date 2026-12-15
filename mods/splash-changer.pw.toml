@@ -1,13 +1,13 @@
 name = "Splash Changer"
-filename = "SplashChanger-1.3.1.jar"
+filename = "SplashChanger-1.5.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/YHxZ7hct/versions/h0yWa6uI/SplashChanger-1.3.1.jar"
+url = "https://cdn.modrinth.com/data/YHxZ7hct/versions/XH7lMhzZ/SplashChanger-1.5.0.jar"
 hash-format = "sha512"
-hash = "6399ff183c500bfa16f9282ca2a19b3fffc3314930663831a6f37023be3199dcf9a7fbaf816793387b273faeecac48ae74ccc7d2cb3ccb44ad96c79ace8f196c"
+hash = "53f7677f6766e383f0ef566b519c62f94dd7df545e0b4de5b2e00c774af7bfb38ff9c2e1ab3aa8802481d00219ccaf165833c534bbb952a29cdfa6cb9b78f989"
 
 [update]
 [update.modrinth]
 mod-id = "YHxZ7hct"
-version = "h0yWa6uI"
+version = "XH7lMhzZ"

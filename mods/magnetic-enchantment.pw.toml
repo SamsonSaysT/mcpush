@@ -1,13 +1,13 @@
 name = "Magnetic Enchantment"
-filename = "magnetic-enchantment-v1.0.5.jar"
+filename = "magnetic-enchantment-1.2.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/cqIcXVf5/versions/n4zKTbv6/magnetic-enchantment-v1.0.5.jar"
+url = "https://cdn.modrinth.com/data/cqIcXVf5/versions/JuPCfPUf/magnetic-enchantment-1.2.0.jar"
 hash-format = "sha512"
-hash = "223873b7b28267f70021018f94d8df8628f5d46ec6a76c4d0e24b9f407a4d4a96ea3f0f84122f10f0edff5c569e7d9ce24ba0fbb92045e721d24c06461df4145"
+hash = "84ee273abf3f47939a1cf50cd32aa5b533a2f35d6b3fc75aa1f08b259c6e3a4a86565bbb8c20ffd913fc6a75b72d776f4a87174b9585e408448b478edf0bb43c"
 
 [update]
 [update.modrinth]
 mod-id = "cqIcXVf5"
-version = "n4zKTbv6"
+version = "JuPCfPUf"

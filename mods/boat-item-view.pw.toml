@@ -1,13 +1,13 @@
 name = "Boat Item View"
-filename = "boatiview-fabric-0.0.9-26.1.jar"
+filename = "boatiview-fabric-0.0.11-26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/BdKIyOLe/versions/szWtRpyh/boatiview-fabric-0.0.9-26.1.jar"
+url = "https://cdn.modrinth.com/data/BdKIyOLe/versions/IBhsOJlh/boatiview-fabric-0.0.11-26.3.jar"
 hash-format = "sha512"
-hash = "11b7ade5101dbb49ea2cf222d2792560de5071a4b0a3acc758b3545807f336141a8522790c462a2182c8db0139aef7b16ca38a9b89031d200a457a6bac6a04d7"
+hash = "1d8f405f3b585a0d7f7d8a6ed77ced62950c9a9bd534427805111d71091ae8b67c2fe4e82144cf0319b2d1e7e50f2d051818df0aa4582b574313d95531b84b0a"
 
 [update]
 [update.modrinth]
 mod-id = "BdKIyOLe"
-version = "szWtRpyh"
+version = "IBhsOJlh"
