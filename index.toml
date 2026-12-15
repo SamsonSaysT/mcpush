@@ -3,18 +3,22 @@ hash-format = "sha256"
 [[files]]
 file = "config/DistantHorizons.toml"
 hash = "c90fed44dd56f54caeeb78af4d626aa475dba3e63e3c63f9da42ac1b5532d74c"
+preserve = true
 
 [[files]]
 file = "config/autorun.properties"
 hash = "e4ba4de0f9bcd484b83453626601db7f79f5a08a53c543831c4760056ddb82cb"
+preserve = true
 
 [[files]]
 file = "config/betterf3.json"
 hash = "2fe994ea74e8913184adb9a575445d6f0de35f0afd520f3ffed302892f07bb09"
+preserve = true
 
 [[files]]
 file = "config/iris.properties"
 hash = "73dc51a9ea26dffd6673e7984002cbd9ae8d21eaee65921db4ee0d04f3330c7f"
+preserve = true
 
 [[files]]
 file = "config/jade/jade.json"
@@ -24,10 +28,12 @@ preserve = true
 [[files]]
 file = "config/paperdoll-client.toml"
 hash = "8a2d88255b8c29dfdd02ed47faa7722b4159346a400308580d163f35b3caa38e"
+preserve = true
 
 [[files]]
 file = "config/simplemenu.json5"
 hash = "f9607c04d61e6f257fc98202205085a87eab2d36c34c334a9c28b12055f7eec6"
+preserve = true
 
 [[files]]
 file = "config/simplemenu/background/background.png"
@@ -52,6 +58,7 @@ hash = "b9e93c00bea287874ef4a60cfa78e7a0f333f15682c8f3fe33c6a7147ddd6d18"
 [[files]]
 file = "config/splashchanger.json"
 hash = "40ad1d3485d0e6ed7fb2b7e27b36b92d6089b1266e9eaf43b0366daa70201806"
+preserve = true
 
 [[files]]
 file = "mods/animal-garden-bull-shark.pw.toml"
